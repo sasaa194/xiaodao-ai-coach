@@ -2,11 +2,75 @@
 
 <p align="center"><img width="304" alt="V0.3 Beta · 中文 · 公开内测候选版" src="assets/badges.png"></p>
 
-<p align="center"><strong>带上一个工作中卡住的问题，跟 AI 一起做一遍。下次，试着自己做成。</strong></p>
+<p align="center"><strong>第一次用 AI？连问题都没想好，也可以开始。</strong></p>
+<p align="center"><a href="#第一次怎么用"><img width="240" alt="新手从这里开始" src="assets/start.png"></a></p>
+<p align="center"><a href="#下次怎么找它">下次怎么找它</a> · <a href="#卡住了怎么办">卡住了怎么办</a> · <a href="#陪练会怎么帮你">看一段对话</a></p>
 
-<p align="center"><a href="https://github.com/sasaa194/xiaodao-ai-coach/archive/refs/heads/main.zip"><img width="208" alt="下载完整 ZIP 包" src="assets/download.png"></a></p>
+## 第一次怎么用
 
-<p align="center"><a href="#三步开始">三步开始</a> · <a href="examples/快速体验.md">示例</a> · <a href="templates/00_使用指南.md">模板</a> · <a href="https://github.com/sasaa194/xiaodao-ai-coach/issues/new?template=feedback.md">反馈</a></p>
+**先不用下载。** 打开你平时用的 AI，比如电脑上的 Codex，新建一个聊天。把下面整段话发给它，一个字都不用改。
+
+点文字框右上角的 **两个重叠小方块** 就能复制。回到 AI 聊天框，粘贴后点发送。
+
+```text
+我是新手，请帮我安装并使用「小岛 AI 陪练」。
+https://github.com/sasaa194/xiaodao-ai-coach
+
+请用自带安装工具安装整个项目，别覆盖已有技能。
+技能名 xiaodao-ai-coach，SKILL.md 在最外层。
+请查技能列表，告诉我装好了吗、下次在哪里用。
+只能临时体验或打不开网址，也请直说。
+需要我操作时，一次只教我一步，告诉我点哪里。
+能用后，先问我平时做什么工作，等我回答。
+```
+
+**发送后，等它回复。** 如果它问「你平时做什么工作？」，就像聊天一样回答。比如「我开了一家小店，每天都要回很多重复的消息」。不用先学怎么写提示词。
+
+## 下次怎么找它
+
+如果 AI 说已安装，先在**同一个软件、同一个项目**里新建一个聊天。把下面这句发过去，试试它还能不能找到陪练。
+
+```text
+请使用 $xiaodao-ai-coach 陪我练习。我不知道 AI 能帮我做什么。
+```
+
+- **能在技能列表里找到它，也能在新聊天里调用**，以后就用上面这句话。换设备或换项目后，可能需要重新安装。
+- **只在刚才的聊天里能用**，可以先回到原来的聊天继续练。临时体验不会自动保存成技能。
+- **上次练到哪儿了？** 安装能保留陪练方法。开新聊天时，可以补一句「上次我练了……，今天想继续……」。
+
+## 卡住了怎么办
+
+<details>
+<summary>找不到复制按钮，或者不知道怎么粘贴</summary>
+
+用鼠标从第一行拖到最后一行，选中整段文字。Windows 按 Ctrl+C 复制，点一下 AI 聊天框，再按 Ctrl+V。Mac 把 Ctrl 换成 Command。手机可以长按文字选择复制，再长按聊天框选择粘贴。
+
+</details>
+
+<details>
+<summary>AI 说打不开网址，或者没有安装功能</summary>
+
+如果软件能打开电脑里的文件夹，可以试试下面的方法。
+
+1. 用电脑[下载陪练文件](https://github.com/sasaa194/xiaodao-ai-coach/archive/refs/heads/main.zip)，到「下载」里找到 xiaodao-ai-coach-main.zip。
+2. Windows 右键选「全部解压缩」，Mac 双击解压。打开解压出来的文件夹，直到能看到 SKILL.md。
+3. 在 AI 软件里选「打开文件夹」，选刚才看到 SKILL.md 的文件夹。发送下面这句话。
+
+```text
+请读取这个文件夹里的 SKILL.md，按需读取 references 和 templates。
+请开始小岛 AI 陪练，先问我平时做什么工作。
+```
+
+这次是手动体验。如果软件只能聊天、不能读取文件或网址，就无法用这个方法加载完整陪练。
+
+</details>
+
+<details>
+<summary>AI 让我给权限，我该怎么办？</summary>
+
+只允许它访问本次安装需要的项目和技能目录。不要发送密码、验证码或客户资料。看不懂提示时，先停下来问它「这一步要访问什么？为什么需要？」。
+
+</details>
 
 ## 陪练会怎么帮你？
 
@@ -23,27 +87,6 @@
 **找出卡点 → 示范一步 → 你来试做 → 对照标准验收 → 留下可复用的方法**
 
 刚接触软件时，可以让陪练一步步示范。已经会做了，就让它只帮你检查。赶时间时也可以直接说「这次请帮我完成」。
-
-## 三步开始
-
-1. **[下载 ZIP](https://github.com/sasaa194/xiaodao-ai-coach/archive/refs/heads/main.zip)**，解压后保留整个文件夹。
-2. **打开文件夹**。用 Codex 或其他能读取本地文件的 AI 工具打开包含 `SKILL.md` 的那一层。
-3. **复制下面这段话**，把最后一句换成你自己的问题。
-
-```text
-请读取当前目录的 SKILL.md，按需读取 references 和 templates 中的相关文件，
-进入小岛 AI 陪练模式。
-我是培训机构老板，每周都要写家长反馈，怎样才能写得更快？
-```
-
-<details>
-<summary>想常驻安装，或只能用普通聊天工具？</summary>
-
-上面三步是手动加载。常驻安装前，请让 Agent 核对当前客户端的官方安装方式，确认目录后再安装。不要盲目执行第三方脚本，也不需要把账号密码交给陪练。
-
-普通聊天工具可手动上传 [SKILL.md](SKILL.md) 和所需的[参考模块](references/)，这种方式仅在对话中加载规则。
-
-</details>
 
 ## 从哪一步开始练？
 
@@ -62,6 +105,9 @@
 
 [查看五级评估标准](references/02_五级能力评估标准.md) · [做一次能力自测](templates/01_AI五级能力自测表.md)
 
+<details>
+<summary>了解作者、教学资料和内测说明</summary>
+
 ## 关于小岛 AI 陪练
 
 菜小岛将《老板的 AI 升级课》中的带教方法整理成了这套 Skill。希望你在完成手头工作的同时，逐渐学会自己判断、纠偏和验收。
@@ -77,3 +123,5 @@
 ## 授权说明
 
 正式许可条款待作者确认。公开可见不等于已获得开源许可；不要将此候选包视为已授权任意商业使用、再发布或二次开发的开源项目。
+
+</details>
