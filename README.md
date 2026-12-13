@@ -2,9 +2,13 @@
 
 <h2 align="center">你知道 AI 很厉害，却不知道怎么让它帮你干活。</h2>
 
-<p align="center">小岛 AI 陪练，陪你解决真实问题，帮你真正学会使用 AI。</p>
+<p align="center"><strong>把小岛老师装进你的 AI 里。</strong></p>
 
-<p align="center"><a href="#第一次怎么用"><img src="assets/first-lesson.png" width="248" alt="小岛老师，带我开始"></a></p>
+<p align="center">不会操作，手把手教你。<br>
+做不满意，帮你找到原因。<br>
+说不清楚，陪你把需求想明白。</p>
+
+<p align="center"><a href="#第一次怎么用"><img src="assets/first-lesson.png" width="248" alt="我也想试试，带我开始 ↓"></a></p>
 
 <p align="center"><a href="#下次怎么找它">下次使用</a>　·　<a href="#已经装过怎么升级">升级</a>　·　<a href="#使用许可与商业合作">商业合作</a></p>
 
